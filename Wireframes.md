@@ -1,8 +1,10 @@
 ## Landing Page
-![LandingPage](https://github.com/iitalix/cyro/assets/115580381/8aa50878-c37b-4615-b792-1bceae1243e4)
+![LandingPage](https://github.com/iitalix/Cybervana/assets/115580381/d65e879b-3844-48ce-84f8-078482337c8c)
+
 
 ## Create/Update Vehicle Post Form
-![CreatePostForm](https://github.com/iitalix/cyro/assets/115580381/90f44b43-b79c-46e3-8258-3619838f0308)
+![CreatePostForm](https://github.com/iitalix/Cybervana/assets/115580381/fd5c7c3d-9c1b-4731-aa45-61fc7ddf1bb6)
+
 
 ## Write/Update Vehicle Review Form
-![WriteReviewForm](https://github.com/iitalix/cyro/assets/115580381/5fdf3280-4c94-4efd-a99a-969679a7f114)
+![WriteReviewForm](https://github.com/iitalix/Cybervana/assets/115580381/3603f020-cb53-45a6-bcb3-cf17efbe3559)

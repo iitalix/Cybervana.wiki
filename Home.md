@@ -1,1 +1,1 @@
-Welcome to the cyvana wiki!
+Welcome to the Cybervana wiki!

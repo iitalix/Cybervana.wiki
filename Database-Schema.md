@@ -1,4 +1,5 @@
 # Database Schema
 
-<img width="1193" alt="CyberDiagram" src="https://github.com/iitalix/Cybervana/assets/115580381/c316b928-acd2-4704-bdd9-b3114cfea032">
+<img width="707" alt="CyberDiagram_2" src="https://github.com/iitalix/Cybervana/assets/115580381/88eb241a-4cf4-49b1-b26d-f78d3fe449eb">
+
 
